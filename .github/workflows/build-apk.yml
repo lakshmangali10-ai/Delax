@@ -60,4 +60,3 @@ jobs:
           name: DEALX-APK
           path: DEALX-debug.apk
           if-no-files-found: error
-          
